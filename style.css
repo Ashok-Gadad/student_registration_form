@@ -1,0 +1,175 @@
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    padding: 30px 15px;
+    color: #333;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(135deg, #162447, #1f4068);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #dce6f5;
+}
+
+/* Form */
+
+form {
+    padding: 30px;
+}
+
+h2 {
+    color: #1f4068;
+    border-bottom: 2px solid #e5eaf2;
+    padding-bottom: 10px;
+    margin: 25px 0 20px;
+    font-size: 21px;
+}
+
+h2:first-child {
+    margin-top: 0;
+}
+
+/* Form Groups */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd3df;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1f6feb;
+    box-shadow: 0 0 5px rgba(31, 111, 235, 0.25);
+}
+
+.form-group textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* Declaration */
+
+.declaration {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 25px 0;
+    font-size: 14px;
+}
+
+.declaration input {
+    margin-top: 3px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.buttons button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #1f6feb;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #164fa8;
+    transform: translateY(-2px);
+}
+
+.buttons .reset-btn {
+    background-color: #64748b;
+}
+
+.buttons .reset-btn:hover {
+    background-color: #475569;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background-color: #f1f5f9;
+    padding: 18px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+}
